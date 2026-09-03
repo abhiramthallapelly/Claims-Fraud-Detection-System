@@ -1,0 +1,76 @@
+{
+  "rules": [
+    {
+      "code": "FD001",
+      "name": "Duplicate Claims",
+      "severity": "HIGH",
+      "weight": 0.9,
+      "action": "Manual review",
+      "description": "Same policy number with incident date within 15 days and same claim type.",
+      "enabled": true
+    },
+    {
+      "code": "FD002",
+      "name": "Stolen Vehicle Recently Insured",
+      "severity": "MEDIUM",
+      "weight": 0.7,
+      "action": "Investigation",
+      "description": "Policy started within 30 days of vehicle theft claim submission.",
+      "enabled": true
+    },
+    {
+      "code": "FD003",
+      "name": "Unusual Claim Time",
+      "severity": "LOW",
+      "weight": 0.4,
+      "action": "Review",
+      "description": "Incident reported between 00:00 and 04:00 hours.",
+      "enabled": true
+    },
+    {
+      "code": "FD004",
+      "name": "Frequent Claims",
+      "severity": "MEDIUM",
+      "weight": 0.6,
+      "action": "Pattern analysis",
+      "description": "More than 3 claims filed under the policy in the last 12 months.",
+      "enabled": true
+    },
+    {
+      "code": "FD005",
+      "name": "Delayed Claim Filing",
+      "severity": "MEDIUM",
+      "weight": 0.65,
+      "action": "Delay investigation",
+      "description": "More than 60 days elapsed between incident date and claim filing without prior notification.",
+      "enabled": true
+    },
+    {
+      "code": "FD006",
+      "name": "Invalid Police Report",
+      "severity": "HIGH",
+      "weight": 0.95,
+      "action": "Flag for fraud",
+      "description": "Police report number could not be verified in the law enforcement database.",
+      "enabled": true
+    },
+    {
+      "code": "FD007",
+      "name": "High Claim Amount vs Policy Sum Insured",
+      "severity": "HIGH",
+      "weight": 0.88,
+      "action": "Financial review",
+      "description": "Claim amount exceeds 90% of sum insured while policy is less than 90 days old.",
+      "enabled": true
+    },
+    {
+      "code": "FD008",
+      "name": "Inconsistent Claimant Information",
+      "severity": "MEDIUM",
+      "weight": 0.7,
+      "action": "Identity verification",
+      "description": "Claimant is not the primary policyholder and contact/relationship details trigger mismatch indicators.",
+      "enabled": true
+    }
+  ]
+}
