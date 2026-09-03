@@ -5,8 +5,6 @@ import {
   FilePlus, 
   FileText, 
   ShieldAlert, 
-  Sliders,
-  Info,
   ShieldCheck,
   X 
 } from 'lucide-react';
@@ -69,24 +67,6 @@ const Sidebar = ({ isOpen, onClose }) => {
           >
             <ShieldAlert size={18} />
             <span>High-Risk Queue</span>
-          </NavLink>
-
-          <NavLink 
-            to="/rules" 
-            className={({ isActive }) => `nav-item ${isActive ? 'active' : ''}`}
-            onClick={onClose}
-          >
-            <Sliders size={18} />
-            <span>Fraud Rules Config</span>
-          </NavLink>
-
-          <NavLink 
-            to="/about" 
-            className={({ isActive }) => `nav-item ${isActive ? 'active' : ''}`}
-            onClick={onClose}
-          >
-            <Info size={18} />
-            <span>About System</span>
           </NavLink>
         </nav>
       </aside>
